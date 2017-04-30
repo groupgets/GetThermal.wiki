@@ -1,6 +1,6 @@
 These instructions detail how to build GetThermal for Raspberry Pi. This was done on a Pi Zero W starting out with Raspbian Jessie, but should work on others (presuming you're starting out with Jessie).
 
-## 1. Upgrade to Raspbian Stretch (testing)
+## 1. Upgrade to Raspbian Stretch (Raspbian 'testing' branch)
 
 This is required to build against the QT 5.7.1 binaries. Instructions [transcribed from linuxconfig.org](https://linuxconfig.org/raspbian-gnu-linux-upgrade-from-jessie-to-raspbian-stretch-9). See there for a more detailed account.
 
