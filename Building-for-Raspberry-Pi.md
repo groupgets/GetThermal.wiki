@@ -27,7 +27,7 @@ apt-get update
 apt-get upgrade
 apt-get dist-upgrade
 ```
-6. For the Zero-W, I also had to fix up the brcmfmac driver
+6. For the Zero-W, I also had to fix up the brcmfmac firmware
 ```
 wget https://raw.githubusercontent.com/RPi-Distro/firmware-nonfree/master/brcm80211/brcm/brcmfmac43430-sdio.txt -O /lib/firmware/brcm/brcmfmac43430-sdio.txt
 ```
