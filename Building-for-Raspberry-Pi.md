@@ -17,6 +17,7 @@ apt-get dist-upgrade
 3. Alter `/etc/apt/sources.list` to point to stretch instead of jessie
 ```
 sed -i 's/jessie/stretch/g' /etc/apt/sources.list
+sed -i 's/jessie/stretch/g' /etc/apt/sources.list.d/raspi.list
 ```
 4. Update new package index
 ```
