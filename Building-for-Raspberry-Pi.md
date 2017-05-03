@@ -66,3 +66,5 @@ cd build
 qmake ..
 make
 ```
+
+Congratulations! Your output binary can be found in `release/GetThermal`
