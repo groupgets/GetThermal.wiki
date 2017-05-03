@@ -69,7 +69,7 @@ make
 
 Congratulations! Your output binary can be found in `release/GetThermal`
 
-You may find that you lack the permissions to use your PT1 as a normal user. The following UDEV rule will allow everyone access to the camera:
+You may find that you lack the permissions to use your PT1 as a normal user. The following command creates a UDEV rule to allow everyone access to the camera:
 ```
 sudo sh -c "echo 'SUBSYSTEMS==\"usb\", ATTRS{idVendor}==\"1e4e\", ATTRS{idProduct}==\"0100\", SYMLINK+=\"pt1\", GROUP=\"usb\", MODE=\"666\"' > /etc/udev/rules.d/99-pt1.rules"
 ```
