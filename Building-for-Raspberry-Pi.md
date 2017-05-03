@@ -39,7 +39,7 @@ reboot
 ## 2. Install development packages
 
 ```
-sudo apt-get install qt5-default qtmultimedia5-dev qtdeclarative5-dev qml-module-qtquick-controls2 qml-module-qtmultimedia qml-module-qtquick-layouts qml-module-qtquick-window2 qml-module-qtquick-templates2 libusb-1.0-0-dev cmake
+sudo apt-get install qt5-default qtmultimedia5-dev qtdeclarative5-dev qml-module-qtquick-controls2 qml-module-qtmultimedia qml-module-qtquick-layouts qml-module-qtquick-window2 qml-module-qtquick-templates2 qml-module-qtgraphicaleffects libusb-1.0-0-dev cmake
 ```
 
 ## 3. Clone and build GetThermal
