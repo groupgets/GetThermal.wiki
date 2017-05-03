@@ -35,3 +35,34 @@ wget https://raw.githubusercontent.com/RPi-Distro/firmware-nonfree/master/brcm80
 ```
 reboot
 ```
+
+## 2. Install development packages
+
+```
+sudo apt-get install qt5-default qtmultimedia5-dev qtdeclarative5-dev qml-module-qtquick-controls2 qml-module-qtmultimedia libusb-1.0-0-dev cmake
+```
+
+## 3. Clone and build GetThermal
+
+1. Clone
+```
+git clone https://github.com/groupgets/GetThermal.git
+cd GetThermal
+git submodule update --init
+```
+2. Build libuvc
+```
+cd libuvc
+mkdir build
+cd build
+cmake ..
+make
+cd ../..
+```
+3. Build getthermal
+```
+mkdir build
+cd build
+qmake ..
+make
+```
