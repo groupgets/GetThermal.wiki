@@ -1,4 +1,4 @@
-These instructions detail how to build GetThermal for Raspberry Pi. This was done on a Pi Zero W starting out with Raspbian Jessie, but should work on others (presuming you're starting out with Jessie).
+These instructions detail how to build GetThermal for Raspberry Pi, presuming you're starting out with Raspbian Jessie.
 
 ## 1. Upgrade to Raspbian Stretch (Raspbian 'testing' branch)
 
@@ -27,11 +27,7 @@ apt-get update
 apt-get upgrade
 apt-get dist-upgrade
 ```
-6. For the Zero-W, I also had to fix up the brcmfmac firmware
-```
-wget https://raw.githubusercontent.com/RPi-Distro/firmware-nonfree/master/brcm80211/brcm/brcmfmac43430-sdio.txt -O /lib/firmware/brcm/brcmfmac43430-sdio.txt
-```
-7. Reboot
+6. Reboot
 ```
 reboot
 ```
