@@ -4,7 +4,7 @@ These instructions detail how to build GetThermal for Raspberry Pi, presuming yo
 
 This is required to build against the QT 5.7.1 binaries. Instructions [transcribed from linuxconfig.org](https://linuxconfig.org/raspbian-gnu-linux-upgrade-from-jessie-to-raspbian-stretch-9). See there for a more detailed account.
 
-1. All commands need to be executed as root, so first su, to keep it simple
+1. All commands need to be executed as root, so open a terminal and run su to execute all commands as root:
 ```
 sudo su root
 ```
@@ -34,7 +34,7 @@ reboot
 
 ## 2. Enable OpenGL Kernel driver
 
-In order to experience acceptable rendering performance (both with and without X) you will have to enable the OpenGL driver.
+In order to experience acceptable rendering performance (both with and without X) you will have to enable the OpenGL driver. Open a terminal and run the following:
 
 ```
 sudo raspi-config
@@ -48,8 +48,12 @@ sudo reboot
 
 ## 3. Install development packages
 
+Open a terminal and install the following packages, required for building GetThermal:
+
 ```
-sudo apt-get install qt5-default qtmultimedia5-dev qtdeclarative5-dev qml-module-qtquick-controls2 qml-module-qtmultimedia qml-module-qtquick-layouts qml-module-qtquick-window2 qml-module-qtquick-templates2 qml-module-qtgraphicaleffects libusb-1.0-0-dev cmake
+sudo apt-get install qt5-default qtmultimedia5-dev qtdeclarative5-dev qml-module-qtquick-controls2 \
+    qml-module-qtmultimedia qml-module-qtquick-layouts qml-module-qtquick-window2 qml-module-qtquick-templates2 \
+    qml-module-qtgraphicaleffects libusb-1.0-0-dev cmake git
 ```
 
 ## 4. Clone and build GetThermal
