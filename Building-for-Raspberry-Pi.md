@@ -32,13 +32,27 @@ apt-get dist-upgrade
 reboot
 ```
 
-## 2. Install development packages
+## 2. Enable OpenGL Kernel driver
+
+In order to experience acceptable rendering performance (both with and without X) you will have to enable the OpenGL driver.
+
+```
+sudo raspi-config
+    Select "Advanced Options"
+    Select "GL Driver"
+    Select "GL (Full KMS) OpenGL desktop driver with full KMS"
+    Select "ok"
+    Select "Finish"
+sudo reboot
+```
+
+## 3. Install development packages
 
 ```
 sudo apt-get install qt5-default qtmultimedia5-dev qtdeclarative5-dev qml-module-qtquick-controls2 qml-module-qtmultimedia qml-module-qtquick-layouts qml-module-qtquick-window2 qml-module-qtquick-templates2 qml-module-qtgraphicaleffects libusb-1.0-0-dev cmake
 ```
 
-## 3. Clone and build GetThermal
+## 4. Clone and build GetThermal
 
 1. Clone
 ```
