@@ -94,3 +94,7 @@ The best way to run the application fullscreen is to use the eglfs QPA plugin:
 ```
 GetThermal -platform eglfs
 ```
+
+### How to install GetThermal on a Raspberry Pi [Video]
+
+[![How to install GetThermal on a Raspberry Pi](https://groupgets-files.s3.amazonaws.com/getthermal/getthermal_video_cover-github.jpg)](https://www.youtube.com/watch?v=l4jXR7OZIUM)
