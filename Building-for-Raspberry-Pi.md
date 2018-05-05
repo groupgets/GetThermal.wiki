@@ -1,38 +1,6 @@
-These instructions detail how to build GetThermal for Raspberry Pi, presuming you're starting out with Raspbian Jessie.
+These instructions detail how to build GetThermal for Raspberry Pi, presuming you're starting out from Raspbian Stretch (the current release). If you're starting out with Raspbian Jessie, first upgrade to Stretch, or see the end of this guide for instructions to upgrade.
 
-## 1. Upgrade to Raspbian Stretch (Raspbian 'testing' branch)
-
-This is required to build against the QT 5.7.1 binaries. Instructions [transcribed from linuxconfig.org](https://linuxconfig.org/raspbian-gnu-linux-upgrade-from-jessie-to-raspbian-stretch-9). See there for a more detailed account.
-
-1. All commands need to be executed as root, so open a terminal and run su to execute all commands as root:
-```
-sudo su root
-```
-2. Start by fully upgrade your current Raspbian system before you proceed with a Stretch upgrade.
-```
-apt-get update
-apt-get upgrade
-apt-get dist-upgrade
-```
-3. Alter `/etc/apt/sources.list` to point to stretch instead of jessie
-```
-sed -i 's/jessie/stretch/g' /etc/apt/sources.list
-```
-4. Update new package index
-```
-apt-get update
-```
-5. Upgrade to stretch
-```
-apt-get upgrade
-apt-get dist-upgrade
-```
-6. Reboot
-```
-reboot
-```
-
-## 2. Enable OpenGL Kernel driver
+## 1. Enable OpenGL Kernel driver
 
 In order to experience acceptable rendering performance (both with and without X) you will have to enable the OpenGL driver. Open a terminal and run the following:
 
@@ -46,7 +14,7 @@ sudo raspi-config
 sudo reboot
 ```
 
-## 3. Install development packages
+## 2. Install development packages
 
 Open a terminal and install the following packages, required for building GetThermal:
 
@@ -58,7 +26,7 @@ sudo apt-get install qt5-default qtmultimedia5-dev qtdeclarative5-dev \
     libusb-1.0-0-dev cmake git
 ```
 
-## 4. Clone and build GetThermal
+## 3. Clone and build GetThermal
 
 1. Clone
 ```
@@ -98,3 +66,39 @@ GetThermal -platform eglfs
 ### How to install GetThermal on a Raspberry Pi [Video]
 
 [![How to install GetThermal on a Raspberry Pi](https://groupgets-files.s3.amazonaws.com/getthermal/getthermal_video_cover-github.jpg)](https://www.youtube.com/watch?v=l4jXR7OZIUM)
+
+***
+
+# Appendix
+
+## Upgrade Raspbian Jessie to Raspbian Stretch
+
+This is only required if you are starting from an older Raspbian Jessie build. It is required to build against the QT 5.7.1 binaries. Instructions [transcribed from linuxconfig.org](https://linuxconfig.org/raspbian-gnu-linux-upgrade-from-jessie-to-raspbian-stretch-9). See there for a more detailed account.
+
+1. All commands need to be executed as root, so open a terminal and run su to execute all commands as root:
+```
+sudo su root
+```
+2. Start by fully upgrade your current Raspbian system before you proceed with a Stretch upgrade.
+```
+apt-get update
+apt-get upgrade
+apt-get dist-upgrade
+```
+3. Alter `/etc/apt/sources.list` to point to stretch instead of jessie
+```
+sed -i 's/jessie/stretch/g' /etc/apt/sources.list
+```
+4. Update new package index
+```
+apt-get update
+```
+5. Upgrade to stretch
+```
+apt-get upgrade
+apt-get dist-upgrade
+```
+6. Reboot
+```
+reboot
+```
